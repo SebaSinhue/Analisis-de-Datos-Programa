@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Smart Academic Intelligence</title>
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="dot"></div>
+    <div>
+      <h1>Datos Universitarios</h1>
+      <p>Sebastian y Benny</p>
+    </div>
+  </div>
+
+  <div class="actions">
+    <form class="filter" method="get" action="/">
+      <label>Año</label>
+      <select name="anio">
+        <option value="" {% if selected_year is none %}selected{% endif %}>Todos</option>
+        {% for y in years %}
+          <option value="{{ y }}" {% if selected_year == y %}selected{% endif %}>{{ y }}</option>
+        {% endfor %}
+      </select>
+      <button type="submit">Aplicar</button>
+    </form>
+
+    <form class="upload" action="/upload" method="post" enctype="multipart/form-data">
+      <input type="file" name="file" accept=".csv" required>
+      <button type="submit">Importar CSV</button>
+    </form>
+
+    <a class="btn ghost" href="/export/json">Exportar JSON</a>
+    <a class="btn ghost" href="/export/csv">Exportar CSV</a>
+  </div>
+</header>
+
+<main class="grid">
+
+  <section class="card">
+    <h2>Materias con mayor índice de reprobación</h2>
+    <img src="{{ img_materias }}" alt="Gráfico materias">
+    <table>
+      <thead><tr><th>Materia</th><th>Índice</th><th>Reprobados</th><th>Total</th></tr></thead>
+      <tbody>
+      {% for m in materias %}
+        <tr>
+          <td>{{ m.materia }}</td>
+          <td>{{ "%.2f"|format(m.indice) }}</td>
+          <td>{{ m.reprobados }}</td>
+          <td>{{ m.total }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Carreras con mayor promedio</h2>
+    <img src="{{ img_carreras }}" alt="Gráfico carreras">
+  </section>
+
+  <section class="card span2">
+    <h2>Tendencias por semestre</h2>
+    <div class="two">
+      <div class="subcard">
+        <h3>Promedio por semestre</h3>
+        <img src="{{ img_sem_prom }}" alt="Promedio por semestre">
+      </div>
+      <div class="subcard">
+        <h3>Tasa de reprobación por semestre</h3>
+        <img src="{{ img_sem_rep }}" alt="Reprobación por semestre">
+      </div>
+    </div>
+  </section>
+
+  <section class="card span2">
+    <h2>Posibles riesgos académicos (Top 20)</h2>
+    <p class="hint">Criterio: <strong>reprobados ≥ 2</strong> o <strong>promedio &lt; 7</strong>.</p>
+    <table>
+      <thead><tr><th>ID</th><th>Carrera</th><th>Promedio</th><th>Reprobados</th><th>Riesgo</th></tr></thead>
+      <tbody>
+      {% for r in riesgos %}
+        <tr>
+          <td>{{ r.id_estudiante }}</td>
+          <td>{{ r.carrera }}</td>
+          <td>{{ "%.2f"|format(r.promedio) }}</td>
+          <td>{{ r.reprobados }}</td>
+          <td class="{{ 'risk' if r.riesgo else 'ok' }}">{{ 'SI' if r.riesgo else 'NO' }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,1602 @@
+[
+  {
+    "id_estudiante": 1,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Algoritmos",
+    "calificacion": 9.8,
+    "semestre": 1,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 2,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 8.9,
+    "semestre": 1,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 3,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Estadistica",
+    "calificacion": 6.1,
+    "semestre": 2,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 4,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Fisica",
+    "calificacion": 9.4,
+    "semestre": 7,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 5,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Fisica",
+    "calificacion": 7.5,
+    "semestre": 7,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 6,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Calculo",
+    "calificacion": 7.4,
+    "semestre": 4,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 7,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Fisica",
+    "calificacion": 6.8,
+    "semestre": 8,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 8,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 9.3,
+    "semestre": 8,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 9,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Base_de_Datos",
+    "calificacion": 6.2,
+    "semestre": 8,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 10,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Programacion",
+    "calificacion": 5.5,
+    "semestre": 6,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 11,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Calculo",
+    "calificacion": 6.4,
+    "semestre": 7,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 12,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Programacion",
+    "calificacion": 7.7,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 13,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Fisica",
+    "calificacion": 9.9,
+    "semestre": 3,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 14,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 9.8,
+    "semestre": 5,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 15,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Calculo",
+    "calificacion": 9.4,
+    "semestre": 7,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 16,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Estadistica",
+    "calificacion": 8.3,
+    "semestre": 5,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 17,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Algoritmos",
+    "calificacion": 9.6,
+    "semestre": 1,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 18,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Estadistica",
+    "calificacion": 5.8,
+    "semestre": 7,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 19,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Algoritmos",
+    "calificacion": 9.1,
+    "semestre": 3,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 20,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Estadistica",
+    "calificacion": 9.9,
+    "semestre": 6,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 21,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Algoritmos",
+    "calificacion": 9.4,
+    "semestre": 7,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 22,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Estadistica",
+    "calificacion": 5.0,
+    "semestre": 5,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 23,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Estadistica",
+    "calificacion": 9.5,
+    "semestre": 7,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 24,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Programacion",
+    "calificacion": 8.1,
+    "semestre": 6,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 25,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Estadistica",
+    "calificacion": 8.4,
+    "semestre": 5,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 26,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Algoritmos",
+    "calificacion": 5.0,
+    "semestre": 6,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 27,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Estadistica",
+    "calificacion": 6.5,
+    "semestre": 4,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 28,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Programacion",
+    "calificacion": 7.4,
+    "semestre": 1,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 29,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Estadistica",
+    "calificacion": 9.4,
+    "semestre": 3,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 30,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Fisica",
+    "calificacion": 8.5,
+    "semestre": 1,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 31,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Base_de_Datos",
+    "calificacion": 5.3,
+    "semestre": 8,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 32,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Estadistica",
+    "calificacion": 9.7,
+    "semestre": 3,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 33,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Fisica",
+    "calificacion": 9.0,
+    "semestre": 7,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 34,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Programacion",
+    "calificacion": 7.1,
+    "semestre": 7,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 35,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Estadistica",
+    "calificacion": 6.2,
+    "semestre": 1,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 36,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Base_de_Datos",
+    "calificacion": 9.4,
+    "semestre": 3,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 37,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Calculo",
+    "calificacion": 9.0,
+    "semestre": 5,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 38,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Algoritmos",
+    "calificacion": 5.5,
+    "semestre": 6,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 39,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Fisica",
+    "calificacion": 6.4,
+    "semestre": 6,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 40,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Calculo",
+    "calificacion": 7.1,
+    "semestre": 8,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 41,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Base_de_Datos",
+    "calificacion": 5.8,
+    "semestre": 5,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 42,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Algoritmos",
+    "calificacion": 6.5,
+    "semestre": 3,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 43,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 7.9,
+    "semestre": 7,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 44,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Base_de_Datos",
+    "calificacion": 9.3,
+    "semestre": 5,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 45,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Fisica",
+    "calificacion": 6.7,
+    "semestre": 6,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 46,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Fisica",
+    "calificacion": 9.7,
+    "semestre": 3,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 47,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Base_de_Datos",
+    "calificacion": 7.9,
+    "semestre": 7,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 48,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Calculo",
+    "calificacion": 7.0,
+    "semestre": 2,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 49,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Calculo",
+    "calificacion": 5.7,
+    "semestre": 3,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 50,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Algoritmos",
+    "calificacion": 6.9,
+    "semestre": 6,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 51,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Calculo",
+    "calificacion": 7.5,
+    "semestre": 3,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 52,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 6.2,
+    "semestre": 6,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 53,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Fisica",
+    "calificacion": 7.7,
+    "semestre": 8,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 54,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Algoritmos",
+    "calificacion": 8.2,
+    "semestre": 3,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 55,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Fisica",
+    "calificacion": 5.4,
+    "semestre": 6,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 56,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Calculo",
+    "calificacion": 8.0,
+    "semestre": 8,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 57,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 8.8,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 58,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 9.9,
+    "semestre": 5,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 59,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Fisica",
+    "calificacion": 7.2,
+    "semestre": 2,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 60,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Estadistica",
+    "calificacion": 9.1,
+    "semestre": 5,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 61,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Calculo",
+    "calificacion": 5.0,
+    "semestre": 1,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 62,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 7.4,
+    "semestre": 5,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 63,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Estadistica",
+    "calificacion": 6.5,
+    "semestre": 4,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 64,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Estadistica",
+    "calificacion": 8.8,
+    "semestre": 1,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 65,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 5.1,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 66,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Fisica",
+    "calificacion": 7.4,
+    "semestre": 7,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 67,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Programacion",
+    "calificacion": 7.1,
+    "semestre": 1,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 68,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 7.3,
+    "semestre": 8,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 69,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Programacion",
+    "calificacion": 6.2,
+    "semestre": 3,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 70,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Calculo",
+    "calificacion": 8.7,
+    "semestre": 1,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 71,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Base_de_Datos",
+    "calificacion": 6.7,
+    "semestre": 4,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 72,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Calculo",
+    "calificacion": 7.1,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 73,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Fisica",
+    "calificacion": 6.9,
+    "semestre": 1,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 74,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Estadistica",
+    "calificacion": 6.3,
+    "semestre": 4,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 75,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Base_de_Datos",
+    "calificacion": 5.9,
+    "semestre": 3,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 76,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Fisica",
+    "calificacion": 8.3,
+    "semestre": 8,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 77,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Programacion",
+    "calificacion": 9.7,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 78,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Base_de_Datos",
+    "calificacion": 7.6,
+    "semestre": 8,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 79,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Base_de_Datos",
+    "calificacion": 9.9,
+    "semestre": 3,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 80,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Programacion",
+    "calificacion": 6.5,
+    "semestre": 3,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 81,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Fisica",
+    "calificacion": 8.5,
+    "semestre": 7,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 82,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Fisica",
+    "calificacion": 8.9,
+    "semestre": 7,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 83,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Estadistica",
+    "calificacion": 7.9,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 84,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 9.7,
+    "semestre": 4,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 85,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 9.7,
+    "semestre": 7,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 86,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Base_de_Datos",
+    "calificacion": 5.7,
+    "semestre": 2,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 87,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Algoritmos",
+    "calificacion": 9.6,
+    "semestre": 7,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 88,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Estadistica",
+    "calificacion": 5.7,
+    "semestre": 4,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 89,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Calculo",
+    "calificacion": 8.9,
+    "semestre": 7,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 90,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Calculo",
+    "calificacion": 6.0,
+    "semestre": 3,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 91,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Base_de_Datos",
+    "calificacion": 9.9,
+    "semestre": 2,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 92,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Algoritmos",
+    "calificacion": 8.6,
+    "semestre": 2,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 93,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Fisica",
+    "calificacion": 6.4,
+    "semestre": 3,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 94,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 9.4,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 95,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 7.3,
+    "semestre": 4,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 96,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Base_de_Datos",
+    "calificacion": 7.1,
+    "semestre": 3,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 97,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Fisica",
+    "calificacion": 9.6,
+    "semestre": 3,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 98,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Algoritmos",
+    "calificacion": 6.5,
+    "semestre": 6,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 99,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Fisica",
+    "calificacion": 5.3,
+    "semestre": 4,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 100,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Base_de_Datos",
+    "calificacion": 6.3,
+    "semestre": 5,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 101,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 9.7,
+    "semestre": 3,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 102,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Programacion",
+    "calificacion": 7.0,
+    "semestre": 8,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 103,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Calculo",
+    "calificacion": 6.9,
+    "semestre": 5,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 104,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Programacion",
+    "calificacion": 5.5,
+    "semestre": 2,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 105,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Algoritmos",
+    "calificacion": 6.2,
+    "semestre": 7,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 106,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Estadistica",
+    "calificacion": 6.0,
+    "semestre": 7,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 107,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Fisica",
+    "calificacion": 6.2,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 108,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Base_de_Datos",
+    "calificacion": 9.6,
+    "semestre": 8,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 109,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 9.5,
+    "semestre": 4,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 110,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Base_de_Datos",
+    "calificacion": 6.9,
+    "semestre": 7,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 111,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Base_de_Datos",
+    "calificacion": 7.0,
+    "semestre": 5,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 112,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Fisica",
+    "calificacion": 9.5,
+    "semestre": 4,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 113,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 9.1,
+    "semestre": 3,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 114,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Estadistica",
+    "calificacion": 7.4,
+    "semestre": 4,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 115,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Fisica",
+    "calificacion": 6.3,
+    "semestre": 7,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 116,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Estadistica",
+    "calificacion": 6.2,
+    "semestre": 8,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 117,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 7.1,
+    "semestre": 1,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 118,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Estadistica",
+    "calificacion": 9.0,
+    "semestre": 8,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 119,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Estadistica",
+    "calificacion": 8.4,
+    "semestre": 8,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 120,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Base_de_Datos",
+    "calificacion": 5.9,
+    "semestre": 1,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 121,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Calculo",
+    "calificacion": 9.7,
+    "semestre": 7,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 122,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Base_de_Datos",
+    "calificacion": 7.2,
+    "semestre": 7,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 123,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Programacion",
+    "calificacion": 8.9,
+    "semestre": 3,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 124,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Fisica",
+    "calificacion": 6.3,
+    "semestre": 7,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 125,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Fisica",
+    "calificacion": 5.5,
+    "semestre": 3,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 126,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Base_de_Datos",
+    "calificacion": 6.2,
+    "semestre": 7,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 127,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Fisica",
+    "calificacion": 5.3,
+    "semestre": 6,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 128,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Base_de_Datos",
+    "calificacion": 9.5,
+    "semestre": 3,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 129,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Estadistica",
+    "calificacion": 8.3,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 130,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Calculo",
+    "calificacion": 8.5,
+    "semestre": 6,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 131,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Estadistica",
+    "calificacion": 7.5,
+    "semestre": 5,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 132,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Algoritmos",
+    "calificacion": 8.0,
+    "semestre": 3,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 133,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 5.2,
+    "semestre": 5,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 134,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Programacion",
+    "calificacion": 7.7,
+    "semestre": 1,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 135,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Algoritmos",
+    "calificacion": 7.9,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 136,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Algoritmos",
+    "calificacion": 9.5,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 137,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Calculo",
+    "calificacion": 6.9,
+    "semestre": 6,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 138,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Base_de_Datos",
+    "calificacion": 8.7,
+    "semestre": 1,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 139,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Estadistica",
+    "calificacion": 9.2,
+    "semestre": 2,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 140,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Programacion",
+    "calificacion": 7.6,
+    "semestre": 8,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 141,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Algoritmos",
+    "calificacion": 5.2,
+    "semestre": 2,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 142,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 9.6,
+    "semestre": 8,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 143,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Estadistica",
+    "calificacion": 9.2,
+    "semestre": 1,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 144,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Base_de_Datos",
+    "calificacion": 8.0,
+    "semestre": 1,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 145,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Fisica",
+    "calificacion": 5.8,
+    "semestre": 7,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 146,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Calculo",
+    "calificacion": 9.2,
+    "semestre": 3,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 147,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 9.1,
+    "semestre": 1,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 148,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Estadistica",
+    "calificacion": 5.1,
+    "semestre": 8,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 149,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 6.8,
+    "semestre": 3,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 150,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Programacion",
+    "calificacion": 8.5,
+    "semestre": 3,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 151,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Fisica",
+    "calificacion": 9.6,
+    "semestre": 8,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 152,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Fisica",
+    "calificacion": 7.7,
+    "semestre": 2,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 153,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Estadistica",
+    "calificacion": 6.0,
+    "semestre": 2,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 154,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Base_de_Datos",
+    "calificacion": 6.0,
+    "semestre": 7,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 155,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Estadistica",
+    "calificacion": 7.3,
+    "semestre": 5,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 156,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Estadistica",
+    "calificacion": 5.6,
+    "semestre": 2,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 157,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Base_de_Datos",
+    "calificacion": 9.4,
+    "semestre": 1,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 158,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Fisica",
+    "calificacion": 6.2,
+    "semestre": 4,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 159,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Programacion",
+    "calificacion": 6.0,
+    "semestre": 2,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 160,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Estadistica",
+    "calificacion": 5.7,
+    "semestre": 7,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 161,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Algoritmos",
+    "calificacion": 8.0,
+    "semestre": 6,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 162,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 9.5,
+    "semestre": 8,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 163,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Base_de_Datos",
+    "calificacion": 7.4,
+    "semestre": 4,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 164,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 7.8,
+    "semestre": 5,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 165,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Estadistica",
+    "calificacion": 8.9,
+    "semestre": 1,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 166,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Estadistica",
+    "calificacion": 6.9,
+    "semestre": 1,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 167,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Programacion",
+    "calificacion": 8.5,
+    "semestre": 3,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 168,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Fisica",
+    "calificacion": 5.5,
+    "semestre": 4,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 169,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Programacion",
+    "calificacion": 6.3,
+    "semestre": 4,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 170,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Algoritmos",
+    "calificacion": 5.3,
+    "semestre": 1,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 171,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Base_de_Datos",
+    "calificacion": 9.1,
+    "semestre": 5,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 172,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Algoritmos",
+    "calificacion": 8.5,
+    "semestre": 4,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 173,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Fisica",
+    "calificacion": 8.4,
+    "semestre": 5,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 174,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Estadistica",
+    "calificacion": 8.9,
+    "semestre": 3,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 175,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Base_de_Datos",
+    "calificacion": 7.0,
+    "semestre": 8,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 176,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Fisica",
+    "calificacion": 7.3,
+    "semestre": 3,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 177,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Estadistica",
+    "calificacion": 7.1,
+    "semestre": 2,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 178,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Algoritmos",
+    "calificacion": 9.2,
+    "semestre": 5,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 179,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Estadistica",
+    "calificacion": 6.0,
+    "semestre": 3,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 180,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Fisica",
+    "calificacion": 9.9,
+    "semestre": 3,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 181,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Estadistica",
+    "calificacion": 6.9,
+    "semestre": 8,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 182,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Programacion",
+    "calificacion": 7.5,
+    "semestre": 4,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 183,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Estadistica",
+    "calificacion": 7.6,
+    "semestre": 8,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 184,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Base_de_Datos",
+    "calificacion": 8.9,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 185,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Calculo",
+    "calificacion": 6.7,
+    "semestre": 2,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 186,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Calculo",
+    "calificacion": 6.0,
+    "semestre": 5,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 187,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Fisica",
+    "calificacion": 7.4,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 188,
+    "carrera": "Ingenieria_Mecanica",
+    "materia": "Programacion",
+    "calificacion": 8.7,
+    "semestre": 4,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 189,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Calculo",
+    "calificacion": 8.0,
+    "semestre": 1,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 190,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Base_de_Datos",
+    "calificacion": 6.3,
+    "semestre": 4,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 191,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Estadistica",
+    "calificacion": 5.5,
+    "semestre": 3,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 192,
+    "carrera": "Ingenieria_Industrial",
+    "materia": "Estadistica",
+    "calificacion": 8.0,
+    "semestre": 6,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 193,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Algoritmos",
+    "calificacion": 9.0,
+    "semestre": 4,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 194,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Algoritmos",
+    "calificacion": 5.8,
+    "semestre": 4,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 195,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 9.7,
+    "semestre": 8,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 196,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Estadistica",
+    "calificacion": 6.1,
+    "semestre": 8,
+    "anio": 2023
+  },
+  {
+    "id_estudiante": 197,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Programacion",
+    "calificacion": 7.1,
+    "semestre": 5,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 198,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Programacion",
+    "calificacion": 7.8,
+    "semestre": 1,
+    "anio": 2024
+  },
+  {
+    "id_estudiante": 199,
+    "carrera": "Ingenieria_en_Computacion",
+    "materia": "Estadistica",
+    "calificacion": 8.3,
+    "semestre": 6,
+    "anio": 2022
+  },
+  {
+    "id_estudiante": 200,
+    "carrera": "Ingenieria_Civil",
+    "materia": "Base_de_Datos",
+    "calificacion": 9.8,
+    "semestre": 8,
+    "anio": 2024
+  }
+]
